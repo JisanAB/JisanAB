@@ -39,6 +39,12 @@ Legal services website.
 GitLab/GitHub coursework and lab tasks from my CSE studies at AIUB — including Arduino/SPI and obstacle-detection lab work.
 - **Tech:** C/C++, Arduino, Git
 
+### 8. Live Location — Real-Time Location Sharing Web App
+Bengali PWA for real-time live location sharing on Google Maps — runs on both Android and iOS. The sharer picks a duration (15 min to 24 hours, or until stopped), taps OK, and gets a 6-digit code + share link; only the person with the code/link can watch the live GPS location (with speed and accuracy) in real time. Location travels phone-to-phone via WebRTC (PeerJS) — no server or database stores it.
+- **Tech:** HTML, CSS, JavaScript, PeerJS/WebRTC, Google Maps, PWA
+- **Live:** https://live-location-flame.vercel.app
+- **Code:** https://github.com/JisanAB/live-location
+
 ---
 
 ## 🛠️ Skills
