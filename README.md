@@ -2,13 +2,13 @@
 
 # JISAN
 
-### Computer Science & Engineering (CSE) Engineer
-**Web Developer • Android Developer • Founder, The Sun Way Ltd.**
+### Computer Science & Engineering (CSE) Student
+**Aspiring Software Engineer • Web & Android Developer**
 
 [![GitHub](https://img.shields.io/badge/GitHub-JisanAB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JisanAB)
 [![Profile Views](https://komarev.com/ghpvc/?username=JisanAB&color=0e75b6&style=for-the-badge&label=Profile+Views)](https://github.com/JisanAB)
 
-*I build practical, production-ready software — e-commerce platforms, PWAs, and Android tools that solve real problems for real users in Bangladesh and beyond.*
+*CSE undergraduate student who learns by building — I create practical web apps, PWAs, and Android tools that solve real problems, and I ship them live for real users.*
 
 </div>
 
@@ -16,11 +16,12 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 **CSE Engineer** — American International University-Bangladesh (AIUB)
-- 🏢 **Founder — [The Sun Way Ltd.](https://github.com/JisanAB)** — all my products are built & branded under this company
-- 🚀 I ship **live products**, not just demos — every featured project below has a working live link
-- 🔒 Most of my client / product source code is kept **private**; this profile showcases what I've built, with live demos
-- 🌱 Currently focused on: **Web Applications, PWAs, Android Development & Embedded Systems**
+- 🎓 **CSE Student (Undergraduate)** — American International University-Bangladesh (AIUB)
+- 💻 **Aspiring Software Engineer** — learning by building real projects, not just theory
+- 🏢 I build my personal projects under my own brand — **The Sun Way Ltd.**
+- 🚀 I ship **live projects**, not just demos — every featured project below has a working live link
+- 🔒 Most of my project source code is kept **private**; this profile showcases what I've built, with live demos
+- 🌱 Currently learning & focused on: **Web Applications, PWAs, Android Development & Embedded Systems**
 - 📍 Based in **Dhaka, Bangladesh**
 
 ---
@@ -63,7 +64,7 @@
 | 7 | **Sunway Legal** | Legal services website. | HTML · JavaScript | Private |
 | 8 | **University Lab Projects** | AIUB CSE coursework & labs — Arduino / SPI, obstacle detection, microprocessor & embedded systems. | C/C++ · Arduino | Private |
 
-> 💡 **Note:** Source code for most products is private (client & commercial work). Live demos are linked above — feel free to try them.
+> 💡 **Note:** Source code for most of my projects is kept private. Live demos are linked above — feel free to try them.
 
 ---
 
@@ -80,7 +81,7 @@
 
 ---
 
-## 🎯 Core Competencies
+## 🎯 Skills I'm Building
 
 ```
 Frontend Development   ████████████████████   HTML / CSS / JavaScript, Responsive & PWA
@@ -95,7 +96,7 @@ API Integration        █████████████████░░
 ## 📫 Connect With Me
 
 - 💻 GitHub — [@JisanAB](https://github.com/JisanAB)
-- 🏢 Company — **The Sun Way Ltd.**
+- 🏢 Project Brand — **The Sun Way Ltd.**
 - 📍 Dhaka, Bangladesh
 
 ---
